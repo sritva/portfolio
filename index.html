@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#10120f">
+    <meta
+      name="description"
+      content="Sritva's portfolio: software projects across AI, routing, developer tools, and machine learning."
+    >
+    <title>Sritva — Software projects</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='12' fill='%23c9f27a'/%3E%3Ctext x='50%25' y='55%25' text-anchor='middle' dominant-baseline='middle' font-family='sans-serif' font-size='22' font-weight='700' fill='%2310120f'%3Es.%3C/text%3E%3C/svg%3E">
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body id="top">
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <a class="wordmark" href="#top" aria-label="Sritva, home"><span class="wordmark-mark">s.</span> sritva</a>
+      <nav aria-label="Main navigation">
+        <a href="#work">Work</a>
+        <a href="#about">About</a>
+        <a class="nav-contact" href="https://github.com/sritva" target="_blank" rel="noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="hero page-wrap" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="status-dot"></span> INDEPENDENT BUILDER · SOFTWARE &amp; AI</p>
+          <h1 id="hero-title">Ideas into<br><span class="accent">useful systems.</span></h1>
+          <p class="hero-intro">I build thoughtful software at the intersection of AI, data, and tools people can use. Here’s a selection of what I’ve been working on.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#work">Explore projects <span aria-hidden="true">↓</span></a>
+            <a class="text-link" href="https://github.com/sritva" target="_blank" rel="noreferrer">Find me on GitHub <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="orbit orbit-one"></div>
+          <div class="orbit orbit-two"></div>
+          <div class="orbit orbit-three"></div>
+          <div class="orbit-core"><span>s.</span></div>
+          <span class="orbit-label label-top">build / learn</span>
+          <span class="orbit-label label-side">ideas → impact</span>
+          <span class="orbit-spark spark-one">✳</span>
+          <span class="orbit-spark spark-two">+</span>
+        </div>
+        <div class="hero-footnote"><span>BASED IN</span><span>BUILDING FOR THE WEB</span><span>SCROLL TO EXPLORE ↓</span></div>
+      </section>
+
+      <section class="work-section section-wrap" id="work" aria-labelledby="work-title">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">SELECTED WORK <span class="muted">/ 2024—26</span></p>
+            <h2 id="work-title">Projects with a point of view.</h2>
+          </div>
+          <p class="section-note">A mix of experiments, tools, and end-to-end products.</p>
+        </div>
+
+        <div class="project-grid">
+          <article class="project-card project-featured" data-category="ai">
+            <div class="project-topline"><span class="project-index">01</span><span class="project-type">AI · HUMAN-CENTERED TOOLS</span></div>
+            <div class="project-visual visual-classifier" aria-hidden="true">
+              <div class="visual-window">
+                <div class="window-dots"><i></i><i></i><i></i><span>thinking profile</span></div>
+                <div class="profile-row"><span class="profile-icon">✳</span><div><b>Creative exploration</b><small>divergent thinking</small></div><strong>68%</strong></div>
+                <div class="profile-bar"><i></i></div>
+                <div class="profile-row second"><span class="profile-icon">◎</span><div><b>Overreliance</b><small>healthy range</small></div><strong>low</strong></div>
+              </div>
+              <span class="visual-stamp">REFLECT<br>+ THINK</span>
+            </div>
+            <div class="project-content">
+              <h3>Prompt Classifier</h3>
+              <p>A thinking companion that classifies prompts and helps people reflect on how they use AI.</p>
+              <div class="tag-list"><span>FastAPI</span><span>React</span><span>LLMs</span></div>
+              <a class="card-link" href="https://github.com/sritva/prompt-classifier" target="_blank" rel="noreferrer">Explore project <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="research">
+            <div class="project-topline"><span class="project-index">02</span><span class="project-type">RESEARCH · ROUTING</span></div>
+            <div class="project-visual visual-roadfit" aria-hidden="true">
+              <svg viewBox="0 0 560 250" role="presentation">
+                <path class="map-line faint" d="M22 212 142 154 172 76 274 30 339 88 505 50M58 44l88 110 126 36 66-102 116 118M235 248l39-68 114-92 48-84M22 116l108 3 114-89 95 60 120 3"/>
+                <path class="map-line" d="M58 44 146 154 272 190 338 88 505 50"/>
+                <circle class="map-node" cx="58" cy="44" r="6"/><circle class="map-node" cx="505" cy="50" r="6"/>
+                <circle class="map-pulse" cx="272" cy="190" r="13"/>
+              </svg>
+              <span class="map-label start-label">START</span><span class="map-label end-label">DESTINATION</span>
+              <div class="map-legend"><i></i> safer route <span>·</span> risk-aware</div>
+            </div>
+            <div class="project-content">
+              <h3>RoadFit-X</h3>
+              <p>Risk-aware vehicle routing that balances travel time with road uncertainty and physical constraints.</p>
+              <div class="tag-list"><span>Python</span><span>FastAPI</span><span>React</span></div>
+              <a class="card-link" href="https://github.com/sritva/RoadFit" target="_blank" rel="noreferrer">Explore project <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="developer-tools">
+            <div class="project-topline"><span class="project-index">03</span><span class="project-type">DEVELOPER TOOLS</span></div>
+            <div class="project-visual visual-codeshare" aria-hidden="true">
+              <div class="code-window">
+                <div class="window-dots"><i></i><i></i><i></i><span>hello-world.java</span></div>
+                <pre><span class="code-purple">public class</span> <span class="code-blue">Snippet</span> {
+  <span class="code-purple">public static void</span> main() {
+    <span class="code-green">share</span>(<span class="code-yellow">"something useful"</span>);
+  }
+}</pre>
+                <div class="code-share"><span>↗</span> shareable snippet</div>
+              </div>
+            </div>
+            <div class="project-content">
+              <h3>CodeShare</h3>
+              <p>A collaborative home for code snippets, with profiles, discovery, sharing, and AI-powered explanations.</p>
+              <div class="tag-list"><span>Spring Boot</span><span>React</span><span>MySQL</span></div>
+              <a class="card-link" href="https://github.com/sritva/CodeShare_v2" target="_blank" rel="noreferrer">Explore project <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="machine-learning">
+            <div class="project-topline"><span class="project-index">04</span><span class="project-type">MACHINE LEARNING</span></div>
+            <div class="project-visual visual-predictor" aria-hidden="true">
+              <div class="chart-heading"><span>CI FAILURE RISK</span><b>LIVE INFERENCE</b></div>
+              <div class="chart-score">0.73<span> operating threshold</span></div>
+              <div class="chart-bars"><i style="--height:32%"></i><i style="--height:48%"></i><i style="--height:41%"></i><i style="--height:68%"></i><i style="--height:55%"></i><i style="--height:86%"></i><i style="--height:72%"></i><i style="--height:100%"></i><i style="--height:74%"></i><i style="--height:91%"></i><i style="--height:64%"></i><i style="--height:83%"></i><i style="--height:49%"></i><i style="--height:71%"></i></div>
+              <div class="chart-axis"><span>PAST RUNS</span><span>PR OPEN →</span></div>
+            </div>
+            <div class="project-content">
+              <h3>CI Failure Predictor</h3>
+              <p>Leak-free, time-aware failure-risk predictions from pull request metadata, with a GitHub Actions integration.</p>
+              <div class="tag-list"><span>Python</span><span>XGBoost</span><span>GitHub Actions</span></div>
+              <a class="card-link" href="https://github.com/sritva/ci-failure-predictor" target="_blank" rel="noreferrer">Explore project <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="about-section section-wrap" id="about" aria-labelledby="about-title">
+        <div class="about-mark" aria-hidden="true"><span>Curiosity<br>→ craft<br>→ impact</span><i>✳</i></div>
+        <div class="about-copy">
+          <p class="eyebrow">A LITTLE ABOUT ME</p>
+          <h2 id="about-title">Building is how I make sense of things.</h2>
+          <p>I like turning interesting questions into working software. My projects span AI and human-centered computing, robust routing, developer experience, and applied machine learning—usually with an emphasis on making the underlying idea practical.</p>
+          <a class="text-link" href="https://github.com/sritva" target="_blank" rel="noreferrer">More about my work on GitHub <span aria-hidden="true">↗</span></a>
+        </div>
+      </section>
+
+      <section class="contact-section section-wrap" aria-labelledby="contact-title">
+        <p class="eyebrow">HAVE A GOOD QUESTION?</p>
+        <h2 id="contact-title">Let’s make something<br><span class="accent">worth using.</span></h2>
+        <a class="button button-primary" href="https://github.com/sritva" target="_blank" rel="noreferrer">Say hello on GitHub <span aria-hidden="true">↗</span></a>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="wordmark" href="#top" aria-label="Back to top"><span class="wordmark-mark">s.</span> sritva</a>
+      <span>Designed &amp; built with curiosity.</span>
+      <span>© <span id="year">2026</span> SRITVA</span>
+    </footer>
+  </body>
+</html>
